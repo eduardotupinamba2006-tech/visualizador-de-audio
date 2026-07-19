@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visualizador de Áudio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🎧 Visualizador de Áudio</h1>
+
+    <label class="upload-btn">
+      📂 Escolher um arquivo de áudio
+      <input type="file" id="file-input" accept="audio/*" hidden>
+    </label>
+
+    <audio id="audio" controls></audio>
+
+    <canvas id="visualizer" width="500" height="200"></canvas>
+
+    <div class="style-select">
+      <button class="style-btn active" data-style="bars">Barras</button>
+      <button class="style-btn" data-style="wave">Onda</button>
+      <button class="style-btn" data-style="circle">Círculo</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

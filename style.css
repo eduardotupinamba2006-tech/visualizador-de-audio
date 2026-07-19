@@ -1,0 +1,11 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); padding: 20px; }
+.card { background: #12121a; color: #fff; width: 100%; max-width: 540px; border-radius: 16px; padding: 24px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+h1 { margin-bottom: 16px; font-size: 20px; }
+.upload-btn { display: block; padding: 12px; border: 2px dashed #444; border-radius: 10px; cursor: pointer; margin-bottom: 16px; font-size: 13px; color: #ccc; }
+.upload-btn:hover { border-color: #7b2ff7; color: #fff; }
+audio { width: 100%; margin-bottom: 16px; }
+canvas { width: 100%; background: #0a0a12; border-radius: 10px; margin-bottom: 16px; }
+.style-select { display: flex; gap: 8px; }
+.style-btn { flex: 1; padding: 10px; border: none; border-radius: 8px; background: #2a2a35; color: #ccc; cursor: pointer; font-size: 13px; }
+.style-btn.active { background: #7b2ff7; color: #fff; }
